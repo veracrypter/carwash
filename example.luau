@@ -1,4 +1,4 @@
-local Library = assert(loadstring(readfile("library.luau")))()
+local Library = assert(loadstring(game:HttpGet(https://raw.githubusercontent.com/veracrypter/carwash/refs/heads/main/library.luau)))()
 
 local window = Library:CreateWindow({
     Title = "carwash",
